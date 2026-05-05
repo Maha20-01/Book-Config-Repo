@@ -1,0 +1,3 @@
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey
+  expiration: 3600000

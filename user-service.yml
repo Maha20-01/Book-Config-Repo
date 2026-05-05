@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: user-service
+
+eureka:
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+
+jwt:
+  secret: mysecretkeymysecretkeymysecretkey
+  expiration: 3600000
